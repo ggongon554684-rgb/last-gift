@@ -50,8 +50,8 @@ export function AmbientAudioToggle() {
       type="button"
       onClick={handleToggle}
       aria-pressed={enabled}
-      aria-label={enabled ? "Mute ambient sound" : "Play quiet ambient sound"}
-      title={enabled ? "Mute ambient sound" : "Ambient sound (off by default)"}
+      aria-label={enabled ? "Mute ambient music" : "Play gentle ambient music"}
+      title={enabled ? "Mute ambient music" : "Play gentle ambient music (off by default)"}
       className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-all active:scale-95 ${
         enabled
           ? "border-olive bg-sage-soft text-olive-dark"
