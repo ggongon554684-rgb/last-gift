@@ -132,7 +132,7 @@ test("Puzzle 03: three exact fragments, wrong order rejected, solved phrase matc
   assert.equal(PUZZLE_3.fragments.length, 3);
   assert.deepEqual(
     PUZZLE_3.fragments.map((fragment) => fragment.label),
-    ["THANK YOU", "FOR THE", "LITTLE THINGS"],
+    ["LITTLE", "THINGS", "MATTER"],
   );
   assert.equal(isExactSequence(PUZZLE_3.initialOrder, PUZZLE_3.answerOrder), false);
 
@@ -143,13 +143,13 @@ test("Puzzle 03: three exact fragments, wrong order rejected, solved phrase matc
   );
   assert.deepEqual(hint, {
     targetIndex: 0,
-    expectedId: "thank-you",
-    message: 'Look for "THANK YOU" — it belongs in the 1st spot.',
+    expectedId: "little",
+    message: 'Look for "LITTLE" — it belongs in the 1st spot.',
   });
 
   const assembled = `${PUZZLE_3.answerOrder
     .map((id) => PUZZLE_3.fragments.find((f) => f.id === id)?.label ?? "")
     .join(" ")}.`;
   assert.equal(assembled, PUZZLE_3.completedPhrase);
-  assert.equal(assembled, "THANK YOU FOR THE LITTLE THINGS.");
+  assert.equal(assembled, "LITTLE THINGS MATTER.");
 });

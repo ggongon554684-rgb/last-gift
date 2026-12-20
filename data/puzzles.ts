@@ -124,7 +124,7 @@ export const PUZZLE_2: GreetingMatchPuzzleConfig = {
   ],
   initialTrayOrder: ["morning", "hello", "good"],
   reflection:
-    "Funny how something as simple as a greeting can make someone feel remembered. You probably didn't think much of it, but I genuinely appreciated those little moments.",
+    "Funny how something as simple as a greeting can make someone feel remembered.",
 };
 
 export const PUZZLE_3: LetterSequencePuzzleConfig = {
@@ -135,13 +135,13 @@ export const PUZZLE_3: LetterSequencePuzzleConfig = {
   instruction:
     "Tap the up and down arrows — or drag the left handle — to arrange the three fragments in order.",
   fragments: [
-    { id: "thank-you", label: "THANK YOU" },
-    { id: "for-the", label: "FOR THE" },
-    { id: "little-things", label: "LITTLE THINGS" },
+    { id: "little", label: "LITTLE" },
+    { id: "things", label: "THINGS" },
+    { id: "matter", label: "MATTER" },
   ],
-  initialOrder: ["for-the", "little-things", "thank-you"],
-  answerOrder: ["thank-you", "for-the", "little-things"],
-  completedPhrase: "THANK YOU FOR THE LITTLE THINGS.",
+  initialOrder: ["things", "matter", "little"],
+  answerOrder: ["little", "things", "matter"],
+  completedPhrase: "LITTLE THINGS MATTER.",
   completionHeadline: "Congratulations! You've put all the pieces together.",
   completionSubtext: "Now, here's something I've been wanting to share with you.",
   readLetterButtonLabel: "Read the letter",
